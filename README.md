@@ -1,4 +1,4 @@
-# my-portfolio[README.md](https://github.com/user-attachments/files/35510994/README.md)
+# my-portfolio
 # Анастасия Лубенина — бизнес-аналитик (e-commerce)
 
 Бизнес-аналитик с опытом 6+ лет в e-commerce и на маркетплейсах: Wildberries, Ozon, Lamoda.
